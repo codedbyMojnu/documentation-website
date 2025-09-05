@@ -1,0 +1,21 @@
+{
+  // Terminal always opens in project root
+  "terminal.integrated.cwd": "${workspaceFolder}",
+
+  // Auto save during recording
+  "files.autoSave": "onWindowChange",
+
+  // Clean editor (good for recording)
+  "workbench.startupEditor": "none",
+  "workbench.editor.enablePreview": false,
+  "breadcrumbs.enabled": false,
+
+  // Better readability
+  "window.zoomLevel": 1,
+  "editor.fontSize": 16,
+  "editor.lineHeight": 24,
+
+  // Optional: consistent tab/space
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true
+}
